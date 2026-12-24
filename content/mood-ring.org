@@ -13,19 +13,19 @@ friends and family, so it is not in the Play Store.
 
 * Get the app
 
-- Android APK: [[/mood-ring/mood-ring-1.1.0.apk][Download Mood Ring 1.1.0]] /(~35 MB, Android 7.0 or newer, 64-bit phones)/
+- Android APK: [[/mood-ring/mood-ring-1.2.0.apk][Download Mood Ring 1.2.0]] /(~53 MB, Android 7.0 or newer, 64-bit phones)/
 - Google Play: /not published. This is a direct download./
 - iOS: /not planned/
 
 #+BEGIN_EXPORT html
 <figure style="margin:1.5rem 0;text-align:center">
-  <a href="/mood-ring/mood-ring-1.1.0.apk">
+  <a href="/mood-ring/mood-ring-1.2.0.apk">
     <img src="/mood-ring/download-qr.svg" alt="QR code linking to the Mood Ring APK download"
          width="200" height="200"
          style="width:200px;height:200px;background:#fff;padding:10px;border-radius:8px;display:inline-block" />
   </a>
   <figcaption style="font-size:0.9em;opacity:0.75;margin-top:0.5rem">
-    Point your phone's camera at this to download the APK (~35&nbsp;MB).
+    Point your phone's camera at this to download the APK (~53&nbsp;MB).
   </figcaption>
 </figure>
 #+END_EXPORT
@@ -33,7 +33,7 @@ friends and family, so it is not in the Play Store.
 If you want to confirm the file you downloaded is the one I published, its SHA-256 is:
 
 #+BEGIN_EXAMPLE
-657e8c7e6182276d92c8102633e193578cd27967364cb8628ad919f55b877021
+9c69b990e41b2ce2c872bc093f2e8cdede58a6150941d6950fa972d5b507e3b9
 #+END_EXAMPLE
 
 * Install
@@ -73,6 +73,9 @@ Samsung, Xiaomi, OnePlus, Huawei, and some other brands add their own extra batt
 Most updates arrive on their own. The app checks for one when it opens and asks before it
 restarts to apply it. You only need to download a new APK when the version number on this page
 changes. You can see which version you have in the app under *Settings → About Mood Ring*.
+
+To install a new APK, open it and tap *Update*. It goes over the version you have and keeps your
+data. Don't uninstall the old one first, because that deletes everything you've entered.
 
 ** Uninstalling
 
@@ -121,5 +124,8 @@ offline. In the US, you can call or text *988* at any time.
   Android *Settings → Google → Backup*. That setting applies to the whole phone.
 - *You can take it with you, or delete it.* *Settings* can export everything to a JSON or CSV
   file that you save wherever you want, or delete all of it from the phone.
+- *You can toss it to another phone.* *Toss to another phone* shows your data as a loop of QR
+  codes, and the [[https://github.com/khtdr/toss][File Toss]] app on the other phone reads them with its camera. Nothing goes
+  over a network. The codes aren't encrypted, so do it somewhere private.
 
 The app is free. It has no paid features, and I have no plans to add any.
